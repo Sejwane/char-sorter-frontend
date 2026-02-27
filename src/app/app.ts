@@ -10,6 +10,10 @@ import { CommonModule } from '@angular/common';
   template: `
     <div style="padding: 2rem; font-family: sans-serif;">
       <h1>Character Sorter</h1>
+      <p>Please be patient when testing this,it runs on a render free tier so render normally
+      goes into sleep mode due to inactivity so when testing it may take some time to
+      load as it prepares the backend,you may keep pressing sort it will not take more than a
+      minute </p>
       <input [(ngModel)]="inputData" placeholder="Enter a word" style="padding: 8px; width: 250px;">
       <button (click)="sortString()" style="padding: 8px; margin-left: 10px;">Sort!</button>
 
