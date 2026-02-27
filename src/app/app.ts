@@ -32,7 +32,7 @@ import { CommonModule } from '@angular/common';
     </div>
   `
 })
-export class App {
+export class AppComponent { // Renamed to AppComponent to fix build error
   private http = inject(HttpClient);
 
   // Sorter logic
@@ -52,7 +52,7 @@ export class App {
   }
 
   runBonusTest() {
-    // Implementing the test form requirement to validate the API endpoint
+   // Implementing the test form requirement to validate the API endpoint [cite: 27, 28]
     const baseUrl = 'https://yhxzjyykdsfkdrmdxgho.supabase.co/functions/v1/application-task';
     const params = `?url=${this.testUrl}&email=${this.testEmail}`;
 
